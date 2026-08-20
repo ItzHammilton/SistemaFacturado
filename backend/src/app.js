@@ -4,6 +4,8 @@ require('dotenv').config();
 
 const productosRoutes = require('./routes/productos.routes');
 const categoriasRoutes = require('./routes/categorias.routes');
+const marcasRoutes = require('./routes/marcas.routes');
+const proveedoresRoutes = require('./routes/proveedores.routes');
 
 const app = express();
 
@@ -18,6 +20,9 @@ app.get('/', (req, res) => {
 
 app.use('/api/productos', productosRoutes);
 app.use('/api/categorias', categoriasRoutes);
+app.use('/api/marcas', marcasRoutes);
+app.use('/api/proveedores', proveedoresRoutes);
+
 
 const PORT = process.env.PORT || 3000;
 
