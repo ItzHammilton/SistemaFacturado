@@ -1,10 +1,5 @@
 const categoriasService = require('../services/categorias.service');
 
-
-// ==========================================
-// OBTENER TODAS
-// ==========================================
-
 const obtenerCategorias = async (req, res) => {
 
     try {
@@ -23,11 +18,6 @@ const obtenerCategorias = async (req, res) => {
         });
     }
 };
-
-
-// ==========================================
-// OBTENER POR ID
-// ==========================================
 
 const obtenerCategoriaPorId = async (req, res) => {
 
@@ -57,11 +47,6 @@ const obtenerCategoriaPorId = async (req, res) => {
     }
 };
 
-
-// ==========================================
-// CREAR
-// ==========================================
-
 const crearCategoria = async (req, res) => {
 
     try {
@@ -90,11 +75,6 @@ const crearCategoria = async (req, res) => {
         });
     }
 };
-
-
-// ==========================================
-// ACTUALIZAR
-// ==========================================
 
 const actualizarCategoria = async (req, res) => {
 
@@ -137,11 +117,6 @@ const actualizarCategoria = async (req, res) => {
         });
     }
 };
-
-
-// ==========================================
-// DESACTIVAR
-// ==========================================
 
 const desactivarCategoria = async (req, res) => {
 

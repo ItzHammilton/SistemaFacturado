@@ -4,11 +4,6 @@ const validarMarca = (req, res, next) => {
         nombre
     } = req.body;
 
-
-    // ==========================================
-    // NOMBRE OBLIGATORIO
-    // ==========================================
-
     if (
         !nombre ||
         typeof nombre !== 'string' ||
@@ -19,11 +14,6 @@ const validarMarca = (req, res, next) => {
             mensaje: 'El nombre de la marca es obligatorio'
         });
     }
-
-
-    // ==========================================
-    // LONGITUD
-    // ==========================================
 
     if (nombre.trim().length > 100) {
 

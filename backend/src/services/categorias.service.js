@@ -1,10 +1,5 @@
 const pool = require('../config/database');
 
-
-// ==========================================
-// OBTENER TODAS LAS CATEGORÍAS
-// ==========================================
-
 const obtenerCategorias = async () => {
 
     const [rows] = await pool.query(`
@@ -21,11 +16,6 @@ const obtenerCategorias = async () => {
     return rows;
 };
 
-
-// ==========================================
-// OBTENER CATEGORÍA POR ID
-// ==========================================
-
 const obtenerCategoriaPorId = async (id) => {
 
     const [rows] = await pool.query(`
@@ -40,11 +30,6 @@ const obtenerCategoriaPorId = async (id) => {
 
     return rows[0];
 };
-
-
-// ==========================================
-// CREAR CATEGORÍA
-// ==========================================
 
 const crearCategoria = async (categoria) => {
 
@@ -67,11 +52,6 @@ const crearCategoria = async (categoria) => {
     return result.insertId;
 };
 
-
-// ==========================================
-// ACTUALIZAR CATEGORÍA
-// ==========================================
-
 const actualizarCategoria = async (id, categoria) => {
 
     const {
@@ -93,11 +73,6 @@ const actualizarCategoria = async (id, categoria) => {
 
     return result.affectedRows;
 };
-
-
-// ==========================================
-// DESACTIVAR CATEGORÍA
-// ==========================================
 
 const desactivarCategoria = async (id) => {
 

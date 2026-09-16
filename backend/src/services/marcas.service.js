@@ -1,10 +1,5 @@
 const pool = require('../config/database');
 
-
-// ==========================================
-// OBTENER TODAS LAS MARCAS
-// ==========================================
-
 const obtenerMarcas = async () => {
 
     const [rows] = await pool.query(`
@@ -21,11 +16,6 @@ const obtenerMarcas = async () => {
     return rows;
 };
 
-
-// ==========================================
-// OBTENER MARCA POR ID
-// ==========================================
-
 const obtenerMarcaPorId = async (id) => {
 
     const [rows] = await pool.query(`
@@ -40,11 +30,6 @@ const obtenerMarcaPorId = async (id) => {
 
     return rows[0];
 };
-
-
-// ==========================================
-// CREAR MARCA
-// ==========================================
 
 const crearMarca = async (marca) => {
 
@@ -67,11 +52,6 @@ const crearMarca = async (marca) => {
     return result.insertId;
 };
 
-
-// ==========================================
-// ACTUALIZAR MARCA
-// ==========================================
-
 const actualizarMarca = async (id, marca) => {
 
     const {
@@ -93,11 +73,6 @@ const actualizarMarca = async (id, marca) => {
 
     return result.affectedRows;
 };
-
-
-// ==========================================
-// DESACTIVAR MARCA
-// ==========================================
 
 const desactivarMarca = async (id) => {
 

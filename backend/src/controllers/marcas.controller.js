@@ -1,10 +1,5 @@
 const marcasService = require('../services/marcas.service');
 
-
-// ==========================================
-// OBTENER TODAS
-// ==========================================
-
 const obtenerMarcas = async (req, res) => {
 
     try {
@@ -23,11 +18,6 @@ const obtenerMarcas = async (req, res) => {
         });
     }
 };
-
-
-// ==========================================
-// OBTENER POR ID
-// ==========================================
 
 const obtenerMarcaPorId = async (req, res) => {
 
@@ -57,11 +47,6 @@ const obtenerMarcaPorId = async (req, res) => {
     }
 };
 
-
-// ==========================================
-// CREAR
-// ==========================================
-
 const crearMarca = async (req, res) => {
 
     try {
@@ -90,11 +75,6 @@ const crearMarca = async (req, res) => {
         });
     }
 };
-
-
-// ==========================================
-// ACTUALIZAR
-// ==========================================
 
 const actualizarMarca = async (req, res) => {
 
@@ -137,11 +117,6 @@ const actualizarMarca = async (req, res) => {
         });
     }
 };
-
-
-// ==========================================
-// DESACTIVAR
-// ==========================================
 
 const desactivarMarca = async (req, res) => {
 

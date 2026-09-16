@@ -8,11 +8,6 @@ const validarProveedor = (req, res, next) => {
         direccion
     } = req.body;
 
-
-    // ==========================================
-    // NOMBRE
-    // ==========================================
-
     if (
         !nombre ||
         typeof nombre !== 'string' ||
@@ -32,11 +27,6 @@ const validarProveedor = (req, res, next) => {
         });
     }
 
-
-    // ==========================================
-    // DOCUMENTO
-    // ==========================================
-
     if (
         documento !== undefined &&
         documento !== null &&
@@ -48,11 +38,6 @@ const validarProveedor = (req, res, next) => {
         });
     }
 
-
-    // ==========================================
-    // TELEFONO
-    // ==========================================
-
     if (
         telefono !== undefined &&
         telefono !== null &&
@@ -63,11 +48,6 @@ const validarProveedor = (req, res, next) => {
             mensaje: 'El teléfono no es válido'
         });
     }
-
-
-    // ==========================================
-    // CORREO
-    // ==========================================
 
     if (
         correo !== undefined &&
@@ -85,11 +65,6 @@ const validarProveedor = (req, res, next) => {
             });
         }
     }
-
-
-    // ==========================================
-    // DIRECCION
-    // ==========================================
 
     if (
         direccion !== undefined &&

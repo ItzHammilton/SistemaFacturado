@@ -1,10 +1,5 @@
 const pool = require('../config/database');
 
-
-// ==========================================
-// OBTENER TODOS LOS PROVEEDORES
-// ==========================================
-
 const obtenerProveedores = async () => {
 
     const [rows] = await pool.query(`
@@ -26,11 +21,6 @@ const obtenerProveedores = async () => {
     return rows;
 };
 
-
-// ==========================================
-// OBTENER PROVEEDOR POR ID
-// ==========================================
-
 const obtenerProveedorPorId = async (id) => {
 
     const [rows] = await pool.query(`
@@ -50,11 +40,6 @@ const obtenerProveedorPorId = async (id) => {
 
     return rows[0];
 };
-
-
-// ==========================================
-// CREAR PROVEEDOR
-// ==========================================
 
 const crearProveedor = async (proveedor) => {
 
@@ -86,11 +71,6 @@ const crearProveedor = async (proveedor) => {
     return result.insertId;
 };
 
-
-// ==========================================
-// ACTUALIZAR PROVEEDOR
-// ==========================================
-
 const actualizarProveedor = async (id, proveedor) => {
 
     const {
@@ -121,11 +101,6 @@ const actualizarProveedor = async (id, proveedor) => {
 
     return result.affectedRows;
 };
-
-
-// ==========================================
-// DESACTIVAR PROVEEDOR
-// ==========================================
 
 const desactivarProveedor = async (id) => {
 

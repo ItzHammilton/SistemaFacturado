@@ -4,11 +4,6 @@ const validarCategoria = (req, res, next) => {
         nombre
     } = req.body;
 
-
-    // ==========================================
-    // NOMBRE
-    // ==========================================
-
     if (
         !nombre ||
         typeof nombre !== 'string' ||
@@ -19,11 +14,6 @@ const validarCategoria = (req, res, next) => {
             mensaje: 'El nombre de la categoría es obligatorio'
         });
     }
-
-
-    // ==========================================
-    // LONGITUD
-    // ==========================================
 
     if (nombre.trim().length > 100) {
 

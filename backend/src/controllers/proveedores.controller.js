@@ -1,10 +1,4 @@
-const proveedoresService =
-    require('../services/proveedores.service');
-
-
-// ==========================================
-// OBTENER TODOS
-// ==========================================
+const proveedoresService = require('../services/proveedores.service');
 
 const obtenerProveedores = async (req, res) => {
 
@@ -24,11 +18,6 @@ const obtenerProveedores = async (req, res) => {
         });
     }
 };
-
-
-// ==========================================
-// OBTENER POR ID
-// ==========================================
 
 const obtenerProveedorPorId = async (req, res) => {
 
@@ -58,11 +47,6 @@ const obtenerProveedorPorId = async (req, res) => {
     }
 };
 
-
-// ==========================================
-// CREAR
-// ==========================================
-
 const crearProveedor = async (req, res) => {
 
     try {
@@ -91,11 +75,6 @@ const crearProveedor = async (req, res) => {
         });
     }
 };
-
-
-// ==========================================
-// ACTUALIZAR
-// ==========================================
 
 const actualizarProveedor = async (req, res) => {
 
@@ -138,11 +117,6 @@ const actualizarProveedor = async (req, res) => {
         });
     }
 };
-
-
-// ==========================================
-// DESACTIVAR
-// ==========================================
 
 const desactivarProveedor = async (req, res) => {
 

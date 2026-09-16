@@ -6,6 +6,10 @@ const productosRoutes = require('./routes/productos.routes');
 const categoriasRoutes = require('./routes/categorias.routes');
 const marcasRoutes = require('./routes/marcas.routes');
 const proveedoresRoutes = require('./routes/proveedores.routes');
+const clientesRoutes = require('./routes/clientes.routes');
+const comprasRoutes = require('./routes/compras.routes');
+const movimientosInventarioRoutes = require('./routes/movimientosInventario.routes');
+
 
 const app = express();
 
@@ -22,6 +26,10 @@ app.use('/api/productos', productosRoutes);
 app.use('/api/categorias', categoriasRoutes);
 app.use('/api/marcas', marcasRoutes);
 app.use('/api/proveedores', proveedoresRoutes);
+app.use('/api/clientes', clientesRoutes);
+app.use('/api/compras', comprasRoutes);
+app.use('/api/movimientos-inventario', movimientosInventarioRoutes);
+
 
 
 const PORT = process.env.PORT || 3000;

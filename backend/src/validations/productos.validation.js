@@ -9,32 +9,17 @@ const validarProducto = (req, res, next) => {
         stock_minimo
     } = req.body;
 
-
-    // ==========================================
-    // CODIGO
-    // ==========================================
-
     if (!codigo || typeof codigo !== 'string' || codigo.trim() === '') {
         return res.status(400).json({
             mensaje: 'El código del producto es obligatorio'
         });
     }
 
-
-    // ==========================================
-    // NOMBRE
-    // ==========================================
-
     if (!nombre || typeof nombre !== 'string' || nombre.trim() === '') {
         return res.status(400).json({
             mensaje: 'El nombre del producto es obligatorio'
         });
     }
-
-
-    // ==========================================
-    // CATEGORIA
-    // ==========================================
 
     if (
         categoria_id === undefined ||
@@ -47,11 +32,6 @@ const validarProducto = (req, res, next) => {
         });
     }
 
-
-    // ==========================================
-    // PRECIO DE COMPRA
-    // ==========================================
-
     if (
         precio_compra === undefined ||
         precio_compra === null ||
@@ -62,11 +42,6 @@ const validarProducto = (req, res, next) => {
             mensaje: 'El precio de compra no es válido'
         });
     }
-
-
-    // ==========================================
-    // PRECIO DE VENTA
-    // ==========================================
 
     if (
         precio_venta === undefined ||
@@ -79,11 +54,6 @@ const validarProducto = (req, res, next) => {
         });
     }
 
-
-    // ==========================================
-    // STOCK MINIMO
-    // ==========================================
-
     if (
         stock_minimo !== undefined &&
         (
@@ -95,11 +65,6 @@ const validarProducto = (req, res, next) => {
             mensaje: 'El stock mínimo no es válido'
         });
     }
-
-
-    // ==========================================
-    // TODO CORRECTO
-    // ==========================================
 
     next();
 };
