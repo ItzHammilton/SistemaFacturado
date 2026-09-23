@@ -9,6 +9,7 @@ const proveedoresRoutes = require('./routes/proveedores.routes');
 const clientesRoutes = require('./routes/clientes.routes');
 const comprasRoutes = require('./routes/compras.routes');
 const movimientosInventarioRoutes = require('./routes/movimientosInventario.routes');
+const facturasRoutes = require('./routes/facturas.routes');
 
 
 const app = express();
@@ -29,6 +30,7 @@ app.use('/api/proveedores', proveedoresRoutes);
 app.use('/api/clientes', clientesRoutes);
 app.use('/api/compras', comprasRoutes);
 app.use('/api/movimientos-inventario', movimientosInventarioRoutes);
+app.use('/api/facturas', facturasRoutes);
 
 
 
